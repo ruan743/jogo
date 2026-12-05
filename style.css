@@ -1,32 +1,78 @@
+@font-face {
+    font-family: "digital";
+    src: url(/jogo-main/jogo-main/DS-DIGIB.woff2);
+}
+
 .arquibancada{
-    background-color: rgb(45, 121, 26);
-    width: 500px;
-    height: 500px;
     justify-self: center;
-    gap: 20px;
     align-self: center;
     margin-top: 200px;
-
 }
+
 .dificuldade{
     width: 60px;
     height: 30px;
+    margin: 5px;
 }
 
 .visual{
-    width: 500px;
+    width: 400px;
     height: 40px;
-    background-color: rgb(58, 150, 35);
+    display: flex;
+    background-color: rgb(124, 123, 123);
+    justify-content: center;
+    align-items: center;
+    
     img{
         width: 25px;
         height: 25px;
-       
     }
    
 }
+
 .bandeira{
     width: 30px;
+    
+    img{
+        width: 30px;
+    }
 }
-.tempo{
+
+.icone_tempo{
     width: 30px;
+    img{
+        width: 30pxS;
+    }
+}
+
+.tempo{
+    font-family: "digital";
+    color: brown;
+    background-color: black;
+    height: 30px;
+    width: 50px;
+    margin: 5px;
+}
+.audio{
+    margin-left: 10px;
+}
+.logica{
+    background-color:rgb(193, 209, 193);
+    width: 400px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(9,44.44px);
+    grid-template-rows: repeat(9,44.44px);
+}
+.bloco{
+    height: 100%;
+    width: 100%;
+}
+.pontos{
+    font-family: "digital";
+    color: brown;
+    background-color: black;
+    height: 30px;
+    width: 50px;
+    margin: 5px;
 }
